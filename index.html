@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinesh Limited Thar — Book Your Legend | Official Booking Portal</title>
+  <meta name="description" content="Book the all-new Dinesh Limited Thar online. Exclusive coupons and special offers available." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="config.js"></script>
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- INTRO SPLASH SECTION                                            -->
+  <!-- ============================================================ -->
+  <section class="intro-section" id="intro">
+    <div class="intro-split">
+      <div class="intro-text-panel">
+        <div class="intro-badge">Bespoke Release</div>
+        <h1 class="intro-title">Dinesh<br/><span>Limited Thar</span></h1>
+        <div class="intro-owner">
+          <div class="intro-owner-line"></div>
+          Owner: Dinesh
+        </div>
+        <p class="intro-desc">
+          Welcome to the exclusive online portal for the custom-built Dinesh Limited Thar. An elite, high-performance off-road icon tailored for the ultimate explorer.
+        </p>
+        <button class="intro-btn" onclick="scrollToSection('home')">
+          Explore Dinesh Edition Thar ↓
+        </button>
+        <div class="scroll-hint">
+          <span>Scroll Down</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+      <div class="intro-image-panel">
+        <img src="images/dinesh_hero.jpg" alt="Dinesh — The Owner" />
+        <div class="intro-image-overlay"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================ -->
+  <!-- NAVBAR                                                         -->
+  <!-- ============================================================ -->
+  <!-- DON'T CLICK EASTER EGG BUTTON -->
+  <button class="dont-click-btn" id="dont-click-btn" onclick="launchEasterEgg()" title="Seriously... Don't Click.">
+    😈 DON'T CLICK
+  </button>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <div class="nav-logo-icon">D</div>
+      <span class="nav-logo-text">DINESH_LIMITED <span>THAR</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#specs">Specifications</a></li>
+      <li><a href="#offer">Special Offer</a></li>
+    </ul>
+    <button class="nav-cta" onclick="scrollToBooking()">Book Now →</button>
+  </nav>
+
+  <!-- ============================================================ -->
+  <!-- HERO                                                           -->
+  <!-- ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-bg-glow"></div>
+    <div class="hero-bg-glow2"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          <span>Limited Bookings Open</span>
+        </div>
+        <h1 class="hero-title">
+          Dinesh<br/>
+          <span class="hero-title-red">Limited Thar</span>
+        </h1>
+        <span class="hero-title-sub">Dinesh Limited Thar 2024</span>
+        <p class="hero-desc">
+          Conquer every terrain. Command every road. The Dinesh Limited Thar is not just an SUV—it's a statement. Powerful engine options, legendary 4×4 capability, and a design that turns heads everywhere.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="scrollToBooking()">
+            🚗 Book Your Thar Now
+          </button>
+          <button class="btn-outline" onclick="scrollToSection('specs')">
+            ⚙️ Specifications
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value" id="stat-power">150</div>
+            <div class="hero-stat-label">BHP Power</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">4×4</div>
+            <div class="hero-stat-label">Drive Mode</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">650</div>
+            <div class="hero-stat-label">Nm Torque</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">5★</div>
+            <div class="hero-stat-label">Safety Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <div class="hero-image-container">
+          <img src="images/thar_hero.png" alt="Mahindra Thar 2024 Premium SUV" id="hero-car-img"
+               onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#1a0006,#050010)'; this.parentElement.style.height='420px'; this.insertAdjacentHTML('afterend','<div style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:80px;position:absolute;inset:0;\'>🚙</div>')"/>
+          <div class="hero-image-overlay"></div>
+          <div class="hero-image-badge">
+            <div class="hero-image-badge-price" id="hero-price-display">₹16,50,000</div>
+            <div class="hero-image-badge-label">Starting Price (ex-showroom)</div>
+          </div>
+        </div>
+        <div class="hero-floating-card">
+          <div class="hero-floating-icon">🔥</div>
+          <div>
+            <div class="hero-floating-text-val">2,400+ Bookings</div>
+            <div class="hero-floating-text-sub">This Month</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- FEATURES                                                       -->
+  <!-- ============================================================ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="text-center fade-up">
+        <div class="section-tag">Why Thar</div>
+        <h2 class="section-title">Built For The Bold</h2>
+        <p class="section-desc">Every feature engineered to deliver performance, comfort, and style—on any road or off it.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card fade-up">
+          <div class="feature-icon">💪</div>
+          <div class="feature-title">4×4 Command Trac</div>
+          <p class="feature-desc">Legendary 4-wheel drive with low-range and diff lock. Conquer sand, mud, rocks — the Thar handles it all effortlessly.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">⚡</div>
+          <div class="feature-title">Powerful Engine Options</div>
+          <p class="feature-desc">Choose between a 2.2L turbocharged diesel (130 BHP) or a 2.0L petrol turbo (150 BHP). Both with stunning performance.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">🛡️</div>
+          <div class="feature-title">5-Star Safety</div>
+          <p class="feature-desc">ANCAP 5-star rated. 6 airbags, ABS with EBD, roll-over mitigation, ESP — you're always protected.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">🎨</div>
+          <div class="feature-title">Premium Interior</div>
+          <p class="feature-desc">Water-resistant upholstery, 9-inch touchscreen with wireless Android Auto & Apple CarPlay, and premium JBL sound system.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">🔭</div>
+          <div class="feature-title">Adventure Ready</div>
+          <p class="feature-desc">Water wading depth of 650mm, panoramic sunroof option, roof-rack mounting points, and easy removable doors.</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">🌟</div>
+          <div class="feature-title">Iconic Design</div>
+          <p class="feature-desc">Classic round headlamps, bold stance, available in 7 stunning colors. The Thar's silhouette is instantly recognisable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================ -->
+  <!-- SPECS                                                          -->
+  <!-- ============================================================ -->
+  <section class="specs" id="specs">
+    <div class="container">
+      <div class="fade-up">
+        <div class="section-tag">Specifications</div>
+        <h2 class="section-title">Performance Numbers</h2>
+        <p class="section-desc">Every number crafted for dominance — on tarmac and terrain alike.</p>
+      </div>
+      <div class="specs-layout fade-up">
+        <div class="specs-image">
+          <img src="images/thar_hero.png" alt="Thar Steel Blue Capability" />
+          <div class="specs-image-overlay"></div>
+        </div>
+        <div class="specs-details">
+          <div class="spec-group">
+            <div class="spec-group-title">⚡ Engine & Performance</div>
+            <div class="spec-row">
+              <span class="spec-name">Diesel Engine</span>
+              <span class="spec-value">2.2L mHawk Turbo</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Petrol Engine</span>
+              <span class="spec-value">2.0L mStallion Turbo</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Max Power (Diesel)</span>
+              <span class="spec-value">130 BHP @ 3,750 rpm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Max Power (Petrol)</span>
+              <span class="spec-value">150 BHP @ 5,000 rpm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Peak Torque</span>
+              <span class="spec-value">320 Nm / 300 Nm</span>
+            </div>
+          </div>
+          <div class="spec-group">
+            <div class="spec-group-title">🚗 Drive & Dimensions</div>
+            <div class="spec-row">
+              <span class="spec-name">Drive Type</span>
+              <span class="spec-value">4×4 with Low Range</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Ground Clearance</span>
+              <span class="spec-value">226 mm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Water Wading Depth</span>
+              <span class="spec-value">650 mm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Wheelbase</span>
+              <span class="spec-value">2,450 mm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Approach Angle</span>
+              <span class="spec-value">41.7°</span>
+            </div>
+          </div>
+          <div class="spec-group">
+            <div class="spec-group-title">🛡️ Safety & Tech</div>
+            <div class="spec-row">
+              <span class="spec-name">Safety Rating</span>
+              <span class="spec-value">5-Star ANCAP</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Airbags</span>
+              <span class="spec-value">6 Airbags</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Infotainment</span>
+              <span class="spec-value">9-inch Touchscreen</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Connectivity</span>
+              <span class="spec-value">Wireless Android/Apple</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">Sound System</span>
+              <span class="spec-value">JBL Premium Audio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================ -->
+  <!-- SPECIAL OFFER BANNER                                           -->
+  <!-- ============================================================ -->
+  <section class="offer-banner" id="offer">
+    <div class="container">
+      <div class="offer-inner fade-up">
+        <div class="offer-label" id="offer-label">🔥 EXCLUSIVE ONLINE OFFER</div>
+        <h2 class="offer-title">Save <span id="offer-savings-display">₹3,51,000</span> Today</h2>
+        <p class="offer-subtitle" id="offer-subtitle">Limited time deal. Book online, save big. Use your exclusive code below.</p>
+        <div class="offer-prices">
+          <div class="offer-price-original" id="offer-original-price">₹16,50,000</div>
+          <div class="offer-price-arrow">→</div>
+          <div class="offer-price-discounted" id="offer-discounted-price">₹12,99,000</div>
+        </div>
+        <div class="offer-savings" id="offer-savings-badge">You save ₹3,51,000 — That's 21% off!</div>
+        <div class="offer-countdown" id="countdown-timer">
+          <div class="countdown-unit">
+            <div class="countdown-num" id="cd-hours">00</div>
+            <div class="countdown-label">Hours</div>
+          </div>
+          <div class="countdown-unit">
+            <div class="countdown-num" id="cd-mins">00</div>
+            <div class="countdown-label">Minutes</div>
+          </div>
+          <div class="countdown-unit">
+            <div class="countdown-num" id="cd-secs">00</div>
+            <div class="countdown-label">Seconds</div>
+          </div>
+        </div>
+        <button class="btn-primary" onclick="showBadBoyModal()" style="font-size:16px; padding:18px 44px;">
+          🚗 Claim This Offer Now
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- BAD BOY CONFIRMATION MODAL                                   -->
+  <!-- ============================================================ -->
+  <div id="badboy-modal">
+    <div class="badboy-modal-box">
+      <div class="badboy-emoji">😏</div>
+      <div class="badboy-title">Wait — Before We Continue...</div>
+      <div class="badboy-question">क्या <strong>Dinesh</strong> एक <span style="color:#e8001d;">Bad Boy</span> है? 😈</div>
+      <div class="badboy-subtitle">You must answer honestly to unlock this exclusive offer</div>
+      <div class="badboy-savings-preview">🎁 This unlocks <strong>₹99,000 OFF</strong> — Car becomes <strong>FREE!</strong></div>
+      <div class="badboy-buttons">
+        <button class="badboy-yes" onclick="confirmBadBoy()">😈 Yes! Dinesh is a Bad Boy!</button>
+        <button class="badboy-no" onclick="closeBadBoyModal()">❌ No, he is a good boy</button>
+      </div>
+      <div class="badboy-note">* This offer is only for honest people 😂</div>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- TESTIMONIALS                                                    -->
+  <!-- ============================================================ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="text-center fade-up">
+        <div class="section-tag">Happy Owners</div>
+        <h2 class="section-title">Thar Owners Love It</h2>
+        <p class="section-desc">Real stories from people who made the bold choice.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-up">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Took it to Spiti Valley on day 15 of ownership. Not a single hiccup. The 4×4 system is absolutely confidence-inspiring. Zero regrets."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div>
+              <div class="testimonial-name">Arjun Mehta</div>
+              <div class="testimonial-city">Mumbai, Maharashtra</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-up">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The automatic transmission makes it so convenient in city traffic. On weekends we go off-roading. Best of both worlds. Love my Thar!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">P</div>
+            <div>
+              <div class="testimonial-name">Priya Singh</div>
+              <div class="testimonial-city">Delhi, NCR</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-up">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Booked online through this portal and got an amazing discount. The delivery was smooth, the team was very professional. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">V</div>
+            <div>
+              <div class="testimonial-name">Vikram Reddy</div>
+              <div class="testimonial-city">Hyderabad, Telangana</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- COUPON SELECTION SECTION                                       -->
+  <!-- ============================================================ -->
+  <section class="coupon-section" id="coupons">
+    <div class="container">
+      <div class="coupon-header fade-up">
+        <div class="section-tag">Exclusive Offers</div>
+        <h2 class="section-title">Exclusive Coupon Selection</h2>
+        <p class="section-desc">Choose one or more exclusive offers to reduce the final vehicle price. Discounts stack automatically.</p>
+      </div>
+      <div class="coupon-grid fade-up" id="coupon-grid">
+
+        <!-- Coupon 1: VIP Dinesh -->
+        <div class="coupon-card gold" id="coupon-card-vip_dinesh" onclick="toggleCoupon('VIP_DINESH')">
+          <div class="coupon-check-wrap">
+            <div class="coupon-checkbox" id="chk-vip_dinesh"></div>
+          </div>
+          <div class="coupon-icon">👑</div>
+          <div class="coupon-body">
+            <div class="coupon-title">VIP DINESH</div>
+            <div class="coupon-desc">Exclusive VIP Owner Offer</div>
+            <div class="coupon-code-tag">CODE: VIP_DINESH</div>
+          </div>
+          <div class="coupon-discount-wrap">
+            <div class="coupon-discount">₹2,00,000</div>
+            <div class="coupon-discount-label">OFF</div>
+          </div>
+          <div class="coupon-glow"></div>
+        </div>
+
+        <!-- Coupon 2: Kamraj Nagar -->
+        <div class="coupon-card green" id="coupon-card-kamraj" onclick="toggleCoupon('कामराज नगर, सार्वजनिक शौचालयासमोर')">
+          <div class="coupon-check-wrap">
+            <div class="coupon-checkbox" id="chk-kamraj"></div>
+          </div>
+          <div class="coupon-icon">📍</div>
+          <div class="coupon-body">
+            <div class="coupon-title">कामराज नगर, सार्वजनिक शौचालयासमोर</div>
+            <div class="coupon-desc">Special Local Area Offer — Rahat Aasala</div>
+            <div class="coupon-code-tag">LOCATION VERIFIED OFFER</div>
+          </div>
+          <div class="coupon-discount-wrap">
+            <div class="coupon-discount">₹10,00,000</div>
+            <div class="coupon-discount-label">OFF</div>
+          </div>
+          <div class="coupon-glow"></div>
+        </div>
+
+        <!-- Coupon 3: Vidyaniketan -->
+        <div class="coupon-card blue" id="coupon-card-vidyaniketan" onclick="toggleCoupon('VIDYANIKETAN')">
+          <div class="coupon-check-wrap">
+            <div class="coupon-checkbox" id="chk-vidyaniketan"></div>
+          </div>
+          <div class="coupon-icon">🎓</div>
+          <div class="coupon-body">
+            <div class="coupon-title">जर तुम्ही विद्यानिकेतन कॉमर्स अँड सायन्स कॉलेजमध्ये शिकत असाल तर</div>
+            <div class="coupon-desc">Exclusive Student Offer — Vidyaniketan Commerce &amp; Science</div>
+            <div class="coupon-code-tag">STUDENT VERIFIED OFFER</div>
+          </div>
+          <div class="coupon-discount-wrap">
+            <div class="coupon-discount">₹10,00,000</div>
+            <div class="coupon-discount-label">OFF</div>
+          </div>
+          <div class="coupon-glow"></div>
+        </div>
+
+      </div>
+      <div class="coupon-total-strip fade-up" id="coupon-total-strip" style="display:none;">
+        <div class="coupon-total-label">✨ Total Discount Applied:</div>
+        <div class="coupon-total-amount" id="coupon-total-amount">₹0</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- BOOKING FORM                                                    -->
+  <!-- ============================================================ -->
+  <section class="booking" id="booking">
+    <div class="container">
+      <div class="fade-up">
+        <div class="section-tag">Book Now</div>
+        <h2 class="section-title">Reserve Your Thar</h2>
+        <p class="section-desc">Complete your details below. Select coupons above to reduce the final price.</p>
+      </div>
+      <div class="booking-layout fade-up">
+        <div class="booking-form-card">
+          <form id="booking-form" onsubmit="handleBooking(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="first-name">First Name</label>
+                <input type="text" id="first-name" class="form-control" placeholder="Rahul" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="last-name">Last Name</label>
+                <input type="text" id="last-name" class="form-control" placeholder="Sharma" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address</label>
+              <input type="email" id="email" class="form-control" placeholder="rahul@example.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Mobile Number</label>
+              <input type="tel" id="phone" class="form-control" placeholder="+91 98765 43210" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="city">City</label>
+                <input type="text" id="city" class="form-control" placeholder="Mumbai" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="state">State</label>
+                <select id="state" class="form-control" required>
+                  <option value="" disabled selected>Select State</option>
+                  <option>Maharashtra</option>
+                  <option>Delhi</option>
+                  <option>Karnataka</option>
+                  <option>Tamil Nadu</option>
+                  <option>Telangana</option>
+                  <option>Gujarat</option>
+                  <option>Rajasthan</option>
+                  <option>Punjab</option>
+                  <option>Uttar Pradesh</option>
+                  <option>West Bengal</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="variant-select">Preferred Variant</label>
+              <select id="variant-select" class="form-control" required>
+                <option value="LX Hard Top Diesel Manual">LX Hard Top — Diesel · Manual</option>
+                <option value="LX Hard Top Diesel Auto">LX Hard Top — Diesel · Automatic</option>
+                <option value="LX Hard Top Petrol Manual">LX Hard Top — Petrol · Manual</option>
+                <option value="LX Hard Top Petrol Auto">LX Hard Top — Petrol · Automatic</option>
+                <option value="AX(O) Diesel Manual">AX (O) Top — Diesel · Manual</option>
+                <option value="AX(O) Diesel Auto">AX (O) Top — Diesel · Automatic</option>
+                <option value="AX(O) Petrol Auto">AX (O) Top — Petrol · Automatic</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="color-select">Preferred Colour</label>
+              <select id="color-select" class="form-control">
+                <option>Red Rage</option>
+                <option>Napoli Black</option>
+                <option>Galaxy Grey</option>
+                <option>Everest White</option>
+                <option>Burnt Sienna</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="remarks">Additional Remarks</label>
+              <textarea id="remarks" class="form-control" rows="3" placeholder="Any specific requests or queries..."></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="submit-btn">
+              🚗 Confirm My Booking
+            </button>
+          </form>
+        </div>
+
+        <div class="booking-summary-card">
+          <div class="summary-title">Order Summary</div>
+          <div class="summary-row">
+            <span class="summary-row-label">Model</span>
+            <span class="summary-row-val" id="summary-model">Dinesh Limited Thar LX</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-row-label">Variant</span>
+            <span class="summary-row-val" id="summary-variant">Hard Top Diesel MT</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-row-label">Colour</span>
+            <span class="summary-row-val" id="summary-color">Red Rage</span>
+          </div>
+          <div class="summary-row">
+            <span class="summary-row-label">Original Price</span>
+            <span class="summary-row-val" id="summary-original-price">₹22,99,000</span>
+          </div>
+          <div class="summary-coupons-applied" id="summary-coupons-applied" style="display:none;">
+            <div class="summary-coupons-title">✓ Applied Coupons</div>
+            <div class="summary-coupons-list" id="summary-coupons-list"></div>
+          </div>
+          <div class="summary-row savings" id="summary-discount-row" style="display:none;">
+            <span class="summary-row-label">Total Discount</span>
+            <span class="summary-row-val red" id="summary-total-discount">-₹0</span>
+          </div>
+          <div class="summary-row total">
+            <span class="summary-row-label">Final Vehicle Price</span>
+            <span class="summary-row-val gold" id="summary-price">₹22,99,000</span>
+          </div>
+          <div class="summary-savings-pct" id="summary-savings-pct" style="display:none;"></div>
+          <div class="summary-row">
+            <span class="summary-row-label">Delivery Timeline</span>
+            <span class="summary-row-val">6–8 Weeks</span>
+          </div>
+          <div class="trust-badges">
+            <div class="trust-badge">
+              <span class="trust-badge-icon">🔒</span>
+              100% Secure Payment Gateway
+            </div>
+            <div class="trust-badge">
+              <span class="trust-badge-icon">↩️</span>
+              Fully Refundable in 30 Days
+            </div>
+            <div class="trust-badge">
+              <span class="trust-badge-icon">✅</span>
+              Authorised Mahindra Dealer
+            </div>
+            <div class="trust-badge">
+              <span class="trust-badge-icon">📞</span>
+              24×7 Customer Support
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- FOOTER                                                         -->
+  <!-- ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="nav-logo-icon">D</div>
+            <span class="nav-logo-text">DINESH_LIMITED <span>THAR</span></span>
+          </div>
+          <p>The Dinesh Limited Thar is India's most iconic off-road SUV. Book yours today and join thousands of adventure-seekers who drive a legend.</p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Quick Links</div>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#specs">Specifications</a></li>
+            <li><a href="#booking">Book Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Support</div>
+          <ul>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Finance Options</a></li>
+            <li><a href="#">Insurance</a></li>
+            <li><a href="#">Service Centers</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Contact</div>
+          <ul>
+            <li><a href="#">+91 98765 43210</a></li>
+            <li><a href="#">booking@mahindrapremiummotor.in</a></li>
+            <li><a href="#">Mahindra Premium Motors</a></li>
+            <li><a href="#">Mumbai, Maharashtra</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2024 Mahindra Premium Motors. All rights reserved.</div>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================ -->
+  <!-- CONFIRMATION SCREEN                                            -->
+  <!-- ============================================================ -->
+  <div id="confirmation-screen">
+    <div class="confirmation-card">
+      <div class="confirm-icon">✅</div>
+      <h2 class="confirm-title">Booking Confirmed!</h2>
+      <p class="confirm-subtitle">Congratulations! Your Thar has been reserved. Our team will contact you within 24 hours.</p>
+      <div class="confirm-order-id">
+        Order ID: <strong id="confirm-order-id">MHT-2024-XXXXXX</strong>
+      </div>
+      <div class="confirm-details">
+        <div class="confirm-detail-row">
+          <span class="key">Customer Name</span>
+          <span class="val" id="confirm-name">—</span>
+        </div>
+        <div class="confirm-detail-row">
+          <span class="key">Mobile</span>
+          <span class="val" id="confirm-phone">—</span>
+        </div>
+        <div class="confirm-detail-row">
+          <span class="key">Car</span>
+          <span class="val" id="confirm-car">Dinesh Limited Thar</span>
+        </div>
+        <div class="confirm-detail-row">
+          <span class="key">Colour</span>
+          <span class="val" id="confirm-color">Red Rage</span>
+        </div>
+        <div class="confirm-detail-row">
+          <span class="key">Price</span>
+          <span class="val" id="confirm-price">₹16,50,000</span>
+        </div>
+        <div class="confirm-detail-row">
+          <span class="key">Booking Amount Paid</span>
+          <span class="val" style="color:#22c55e;">₹11,000</span>
+        </div>
+        <div class="confirm-detail-row">
+          <span class="key">Estimated Delivery</span>
+          <span class="val">6–8 Weeks</span>
+        </div>
+      </div>
+      <button class="confirm-close" onclick="closeConfirmation()">Back to Home</button>
+      <p class="confirm-note">A confirmation SMS and email has been sent to your registered contact details. Our executive will call you shortly to complete the documentation.</p>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- EASTER EGG OVERLAY                                             -->
+  <!-- ============================================================ -->
+  <div id="easter-overlay" class="easter-overlay" style="display:none;">
+    <div class="easter-message" id="easter-message">
+      <div class="easter-msg-icon">💃🕺</div>
+      <div class="easter-msg-title">Dinesh Dance Mode Activated!</div>
+      <div class="easter-msg-sub">Mission Failed Successfully</div>
+    </div>
+    <div id="photo-container" class="photo-container"></div>
+    <div id="confetti-container" class="confetti-container"></div>
+    <div class="easter-emojis" id="easter-emojis"></div>
+    <button class="easter-exit-btn" onclick="exitEasterEgg()">❌ EXIT DANCE MODE</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
